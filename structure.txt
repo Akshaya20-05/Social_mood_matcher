@@ -1,0 +1,10 @@
+social-mood-matcher
+¦
++-- dataset
+¦   +-- tweets.csv
+¦
++-- model
+|  |-- train_model.py
++-- app.py
++-- requirements.txt
++-- README.md

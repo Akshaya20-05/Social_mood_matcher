@@ -1,0 +1,7 @@
+Input:
+
+I feel very excited today
+
+Output:
+
+Predicted Mood: happy
